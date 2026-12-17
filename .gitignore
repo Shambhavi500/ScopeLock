@@ -11,3 +11,6 @@ playwright-report/
 
 # Demo recordings
 video/
+
+# Local editor/agent tooling
+.claude/
