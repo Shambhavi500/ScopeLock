@@ -384,7 +384,7 @@ These are screenshots of the running app, taken locally on the built-in PayPal s
 Requires Node.js 22 or later. With no keys at all, ScopeLock runs the full loop on its built-in PayPal simulator and rule-based extractor.
 
 ```bash
-git clone https://github.com/SanTiwari07/ScopeLock.git
+git clone https://github.com/Shambhavi500/ScopeLock.git
 ```
 
 ```bash
