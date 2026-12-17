@@ -1,5 +1,5 @@
 /**
- * Day-1 PayPal sandbox smoke test (implementation.md §7.6). Run: npm run smoke
+ * Day-1 PayPal sandbox smoke test (docs/implementation.md §7.6). Run: npm run smoke
  *
  * 1. OAuth token
  * 2. Create + send a $1 invoice to DEMO_CLIENT_EMAIL
