@@ -469,6 +469,16 @@ Check the connection at `/health`.
 | Gating | 4 |
 | Pricing | 3 |
 
+## Documentation
+
+| Document | What it covers |
+|---|---|
+| [docs/prd.md](docs/prd.md) | Product requirements: problem, users, P0 scope and risks |
+| [docs/implementation.md](docs/implementation.md) | Implementation plan, stack, build order and definition of done |
+| [docs/DESIGN.md](docs/DESIGN.md) | Design system tokens and UI rules |
+| [docs/SUBMISSION.md](docs/SUBMISSION.md) | Hackathon submission write-up |
+| [docs/devpost-story.md](docs/devpost-story.md) | Devpost project story |
+
 ## Current limits
 
 This is a hackathon build, and these are the honest edges:
